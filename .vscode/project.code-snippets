@@ -1,0 +1,8 @@
+{
+  "Console Log": {
+    "prefix": "log",
+    "body": "console.log(\"$1\")$0",
+    "description": "console.log with empty string",
+    "scope": "javascript,typescript,javascriptreact,typescriptreact"
+  }
+}
